@@ -55,7 +55,7 @@ static func pick_signals_dialog(signals_to_display:PackedStringArray=[], valid_s
 	
 	dialog.add_content(file_list)
 	
-	var resp = await dialog.get_response()
+	var resp = await dialog.show_dialog()
 	if resp.cancelled:
 		return
 	
